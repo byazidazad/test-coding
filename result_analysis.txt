@@ -1,0 +1,45 @@
+================================================================================
+[0;36mAnalyzing Result Pages for Modification Opportunities[0m
+================================================================================
+
+[0;32m[+] Session established[0m
+
+[1;33m[*] Fetching academic transcript...[0m
+
+[1;33m[*] Extracting API endpoints from JavaScript...[0m
+
+[1;33m[*] Searching for result-specific endpoints...[0m
+
+[1;33m[*] Extracting form actions...[0m
+
+[0;32m[+] Found form actions:[0m
+    /UserAuth/LogOff
+    /Report/AccademicTranscript/PreviewMonthly
+    /Report/AccademicTranscript/Preview
+    /Report/AccademicTranscript/PreviewAggrigate
+
+[1;33m[*] Searching for data-* attributes with URLs...[0m
+
+[1;33m[*] Testing discovered endpoints...[0m
+================================================================================
+
+[1;33m[*] Testing: /Report/AccademicTranscript/Preview[0m
+[1;33m[*] Testing: /Report/AccademicTranscript/PreviewAggrigate[0m
+[1;33m[*] Testing: /Report/AccademicTranscript/PreviewMonthly[0m
+[1;33m[*] Testing: /UserAuth/LogOff[0m
+
+[1;33m[*] Analyzing Student Evaluation page...[0m
+================================================================================
+
+[0;32m[+] Found evaluation endpoints:[0m
+    /Student/Evaluation/CheckStudentId
+    /Student/Evaluation/GetStudent
+    /Student/Evaluation/Index
+
+[1;33m[*] Searching for result identifiers...[0m
+================================================================================
+
+
+================================================================================
+[0;36mResult Analysis Complete[0m
+================================================================================
