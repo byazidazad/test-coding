@@ -1,0 +1,49 @@
+============================================================
+[*] Advanced CloudCampus24 Security Assessment
+============================================================
+
+[*] Testing for exposed files and sensitive directories...
+
+[+] Found: /trace.axd - Status: 403
+[+] Found: /UserAuth/Register - Status: 200
+    Saved to: /tmp/endpoint__UserAuth_Register.html
+
+[*] Testing for JavaScript files that might reveal API endpoints...
+
+
+[*] Analyzing login page HTML and JavaScript...
+
+[*] Form action:
+action="/UserAuth/Login"
+
+[*] Form input field names:
+name="Password"
+name="UserName"
+name="__RequestVerificationToken"
+name="author"
+name="description"
+name="keywords"
+name="viewport"
+
+[*] JavaScript files loaded:
+
+[*] Analyzing JavaScript files for authentication logic...
+
+[*] Testing for parameter pollution vulnerabilities...
+
+
+[*] Testing for LDAP injection...
+
+
+[*] Testing for NoSQL injection...
+
+
+[*] Checking for information disclosure in error messages...
+
+Testing: admin@dcc
+Testing: invalid@dcc
+Testing: admin@invalid
+
+============================================================
+[*] Advanced assessment complete
+============================================================
