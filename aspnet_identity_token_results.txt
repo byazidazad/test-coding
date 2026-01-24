@@ -1,0 +1,70 @@
+========================================
+ASP.NET Identity Token Exploitation
+Target: https://portal.cloudcampus24.com
+Exploiting ASP.NET Identity Token Generation
+Date: Sat Jan 24 12:07:35 UTC 2026
+========================================
+
+[1] Testing ASP.NET Identity Data Protection Tokens
+====================================================
+[*] ASP.NET Identity uses Data Protection API for reset tokens
+[*] Tokens are typically: Base64(Encrypt(UserId|Purpose|Expiry))
+[*] Reset requested at timestamp: 1769256456
+
+[2] Testing Known ASP.NET Identity Vulnerabilities
+===================================================
+[*] Testing CVE-2023-24936 (Token Validation Bypass)...
+
+[3] Token Generation Timing Attack
+===================================
+[*] Requesting resets at precise intervals...
+  Request 1 at: 1769256463 (1769256463008540364)
+  Request 2 at: 1769256469 (1769256469538170582)
+  Request 3 at: 1769256475 (1769256475605169695)
+  Request 4 at: 1769256481 (1769256481592109561)
+  Request 5 at: 1769256487 (1769256487814653087)
+  Request 6 at: 1769256494 (1769256494454950936)
+  Request 7 at: 1769256500 (1769256500650483536)
+  Request 8 at: 1769256508 (1769256508018078259)
+  Request 9 at: 1769256514 (1769256514593800339)
+  Request 10 at: 1769256520 (1769256520835508980)
+
+[4] Testing UserId-Based Token Generation
+==========================================
+[*] ASP.NET Identity tokens often include UserId...
+[*] Testing tokens for UserId: admin@dcc
+[*] Testing tokens for UserId: Admin@dcc
+[*] Testing tokens for UserId: 1
+[*] Testing tokens for UserId: 00000000-0000-0000-0000-000000000001
+[*] Testing tokens for UserId: ac4da2ae35b88cd4873a9fa1b7b77e22
+
+[5] Testing for Known Machine Keys
+===================================
+[*] Testing if default/known machine keys are used...
+[*] If machine key is weak, tokens can be forged
+[*] Note: Actual exploitation requires ysoserial.net or similar
+
+[6] Testing Token Expiry Bypass
+================================
+[*] Testing if expired tokens are accepted...
+
+[7] Testing Cross-Account Token Reuse
+=======================================
+[*] Testing if tokens can be used across accounts...
+
+[8] Testing Hexadecimal Token Patterns
+========================================
+[*] Testing common hex patterns...
+
+[9] Testing URL-Encoded Token Bypass
+=====================================
+[*] Testing various URL encoding techniques...
+
+[10] Final Token Attempts
+=========================
+[*] Testing final common patterns...
+
+========================================
+ASP.NET Identity Token Exploitation Complete
+Results saved to: aspnet_identity_token_results.txt
+========================================
